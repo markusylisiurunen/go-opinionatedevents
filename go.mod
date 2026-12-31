@@ -1,6 +1,6 @@
 module github.com/markusylisiurunen/go-opinionatedevents
 
-go 1.23
+go 1.25.0
 
 require (
 	github.com/go-playground/validator/v10 v10.23.0
@@ -19,6 +19,6 @@ require (
 	golang.org/x/crypto v0.29.0 // indirect
 	golang.org/x/net v0.31.0 // indirect
 	golang.org/x/sys v0.27.0 // indirect
-	golang.org/x/text v0.20.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
